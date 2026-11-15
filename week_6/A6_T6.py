@@ -31,11 +31,17 @@ def ciphering(rows):
 
             for character in row:
                 if character in LOWER_ALPHABETS:
-                    position = LOWER_ALPHABETS.index(character)
+                    position = 0
+                    for i in range(len(LOWER_ALPHABETS)):
+                        if LOWER_ALPHABETS[i] == character:
+                            position = i
                     newCharacter = LOWER_ALPHABETS[(position + 13) % 26]
 
                 elif character in UPPER_ALPHABETS:
-                    position = UPPER_ALPHABETS.index(character)
+                    position = 0
+                    for i in range(len(UPPER_ALPHABETS)):
+                        if UPPER_ALPHABETS[i] == character:
+                            position = i
                     newCharacter = UPPER_ALPHABETS[(position + 13) % 26]
 
                 else:
