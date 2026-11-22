@@ -33,3 +33,9 @@ Week 5 Task 7: https://github.com/hlavackovakatarina/Python_programming_week5_ta
 Week 6 Task 5: https://github.com/hlavackovakatarina/Python_programming_week6_task5
 
 Week 6 Task 6: https://github.com/hlavackovakatarina/Python_programming_week6_task6
+
+### WEEK 7
+
+Week 7 Task 4: https://github.com/hlavackovakatarina/Python_programming_week7_task4
+
+Week 7 Task 5: https://github.com/hlavackovakatarina/Python_programming_week7_task5
