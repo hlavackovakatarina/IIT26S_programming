@@ -30,4 +30,5 @@ def displayOptions():
     choice = input("Enter your choice: ")
     return choice
     
-main()
+if __name__ == "__main__":
+    main()

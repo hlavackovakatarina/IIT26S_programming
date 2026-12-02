@@ -1,7 +1,7 @@
 def main():
     print("Program starting.")
-    showOptions()
     while True:
+        showOptions()
         choice = askChoice()
         if choice == "0":
             break
@@ -15,10 +15,12 @@ def main():
                 print(f"{value1} * {value2} = {value1 * value2}")
             elif choice == "4":
                 print(f"{value1} / {value2} = {value1 / value2}")
+            else:
+                print("Unknown option.")
     print("Program ending.")
 
 def showOptions():
-    print("""Options:
+    print("""\nOptions:
 1 - Add
 2 - Subtract
 3 - Multiply
@@ -34,4 +36,5 @@ def askValues():
     value2 = float(input("Insert second addend value: "))
     return value1, value2
 
-main()
+if __name__ == "__main__":
+    main()
